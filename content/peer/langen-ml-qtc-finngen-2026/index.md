@@ -16,6 +16,10 @@ publication_types:
 publication: '*Clin Transl Sci*'
 doi: 10.1111/cts.70577
 featured: true
+
+# Summary. An optional shortened abstract.
+summary: We tested whether a machine learning model trained on FinnGen genomic and medication data could flag drugs linked to QTc prolongation. In over 10,000 individuals, ML-detected associations rarely matched expert-curated knowledge, effect sizes for known positives were clinically trivial, and the approach did not reliably identify QT-prolonging medications—underscoring limits of ML for this safety task versus expert evidence review.
+
 image:
   placement: 2
   focal_point: Smart
